@@ -1,0 +1,10 @@
+﻿body {
+    background: #10141c;
+    color: #edf1f7;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 24px;
+    border-radius: 12px;
+}

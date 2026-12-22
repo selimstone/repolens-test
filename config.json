@@ -1,0 +1,6 @@
+﻿{
+    "name": "repolens-test",
+    "version": "1.0.0",
+    "enabled": true,
+    "languages": ["JavaScript", "TypeScript", "Python", "Go", "Java"]
+}
