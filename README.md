@@ -2,6 +2,13 @@
 
 This repository tests RepoLens File Explorer.
 
+
+<p align="center">
+  <a href="https://github.com/sponsors/selimstone">
+    <img src="https://img.shields.io/badge/Sponsor-Selim%20on%20GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" />
+  </a>
+</p>
+
 ## Supported languages
 
 - JavaScript
@@ -9,9 +16,3 @@ This repository tests RepoLens File Explorer.
 - Python
 - Go
 - Java
-
----
-
-## Support
-
-If you find this project useful, consider [supporting my open-source work on GitHub Sponsors](https://github.com/sponsors/selimstone). Your support helps me maintain existing projects, fix bugs, and develop new tools. 💙
